@@ -1,3 +1,7 @@
+Wednesday 20th at 8pm UTC at https://appear.in/mathml-association
+
+Proposed Agenda:
+
 * Discussion and signature of the by laws
   https://github.com/fred-wang/MathMLAssociation/blob/master/NonProfitCorporateByLaws.md
   https://github.com/fred-wang/MathMLAssociation/issues/2#issuecomment-89769478
