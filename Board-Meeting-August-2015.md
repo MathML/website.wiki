@@ -46,4 +46,5 @@ Logo proposals:
    c) https://cloud.githubusercontent.com/assets/567455/8001813/b5bed06e-0b69-11e5-9df2-1bdc04ef72c8.png
    d) https://cloud.githubusercontent.com/assets/2777736/8019433/c647b0ce-0c4d-11e5-89f3-3412a625e60b.png
    e) https://cloud.githubusercontent.com/assets/567455/8019144/60c74542-0c3f-11e5-9ce4-997914d7fea6.png
-   f) https://cloud.githubusercontent.com/assets/567455/8019454/14f38882-0c4f-11e5-8cfa-af007fe01a2a.png
+   f) https://cloud.githubusercontent.com/assets/567455/8019454/14f38882-0c4f-11e5-8cfa-af007fe01a2a.png (STIX, math italic w)
+   g) https://cloud.githubusercontent.com/assets/567455/9045616/b788a5e8-3a24-11e5-814c-229a8e6e118b.png (Latin Modern Math, math italic w)
