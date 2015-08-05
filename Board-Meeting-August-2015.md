@@ -17,7 +17,9 @@ Agenda:
 
 * Decide the next steps:
   a) Web site and PR blitz (Moritz, Deyan, Raniere?)
+
   b) Bank & paypal account ; tax-exemption papers (Deyan, Frédéric?)
+
   c) Define and discuss affiliate categories, "Advisory Council" etc try first sponsor/donations (Michael, Frédéric?)
 
 Logo proposals:
