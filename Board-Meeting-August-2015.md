@@ -4,6 +4,7 @@ Agenda:
                                                                  
 * Vote for the MathML Manifesto.
   http://dev.mathml-association.org/manifesto.html
+  Corrections: https://github.com/MathML/website/commit/e45845ff956b476292b4e08ecf09b21f3960cecd
 
 * Vote for a MathML logo and slogan to use as an interim. Frédéric proposed "The MathML Association, a math group acting on the Web". For the logo proposals, see the summary at then end of the page. We currently use 5)e)
 
