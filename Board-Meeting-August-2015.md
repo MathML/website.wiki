@@ -13,7 +13,6 @@ Agenda:
     Directors shouldn't require to be in an affiliate.
 
   b) https://github.com/MathML/website/pull/3
-    Moritz has concerns about immediate publication of minutes.
     Do we really want that, given that the board meetings are public anyway?
 
 * Decide the next steps:
