@@ -9,4 +9,6 @@ Agenda:
 
 - Vote for the License of Website content: Raniere proposes to release all the content under "Creative Commons Attribution 4.0 International License".
 
+- Vote for a slogan.
+
 - Elect the Board Officers: Board President, Vice President, Secretary, Treasurer. https://github.com/fred-wang/MathMLAssociation/blob/master/NonProfitCorporateByLaws.md#article-vi---officers
