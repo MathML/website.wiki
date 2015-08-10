@@ -8,3 +8,5 @@ Agenda:
   3) Decide the License. Since some versions of the logo use glyphs from LPPL fonts, the legally safest option is to use LPPL too. This also make use of the logo (by affiliates etc) easier. Pull request: https://github.com/MathML/logo/pull/4
 
 - Vote for the License of Website content: Raniere proposes to release all the content under "Creative Commons Attribution 4.0 International License".
+
+- Elect the Board Officers: Board President, Vice President, Secretary, Treasurer. https://github.com/fred-wang/MathMLAssociation/blob/master/NonProfitCorporateByLaws.md#article-vi---officers
