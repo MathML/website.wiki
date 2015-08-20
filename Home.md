@@ -1,6 +1,6 @@
 # MathML Wiki
 
-## Agenda of Board Meetings
+## Agendas of Board Meetings
 
 * [May](Board-Meeting-May-2015)
 * [August](Board-Meeting-August-2015)
