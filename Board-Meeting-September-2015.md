@@ -7,8 +7,7 @@ Agenda:
   2) State that the descriptions in the SVG "desc" elements  (useful to make it accessible to visually impaired) is also part of the official logo.
   3) Decide the License. Since some versions of the logo use glyphs from LPPL fonts, the legally safest option is to use LPPL too. This also make use of the logo (by affiliates etc) easier. Pull request: https://github.com/MathML/website/pull/22
 
-- Vote for the License of Website content: Raniere proposes to release all the content under "Creative Commons Attribution 4.0 International License". TODO: add pull request
-
+- Vote for the License of Website content: Raniere proposes to release all the content under "Creative Commons Attribution 4.0 International License". https://github.com/MathML/website/pull/25
 - Vote for a slogan.
 
 - Elect the Board Officers: Board President, Vice President, Secretary, Treasurer. https://github.com/MathML/website/blob/master/legal-documents/non-profit-corporate-by-laws.md#article-vi---officers
