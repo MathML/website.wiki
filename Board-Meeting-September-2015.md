@@ -12,5 +12,7 @@ Agenda:
 - Elect the Board Officers: Board President, Vice President, Secretary, Treasurer. https://github.com/MathML/website/blob/master/legal-documents/non-profit-corporate-by-laws.md#article-vi---officers
 - Discuss progress on Form 1023 EZ (tax exempt status)
 - Discuss progress on Affiliates
+- Discuss progress on Donations (need to setup bank/paypal account, secured online payment,
+perhaps tax-exempt status...)
 
 # Slogan Proposals
