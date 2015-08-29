@@ -22,7 +22,7 @@ Agenda:
 
   c) Define and discuss affiliate categories, "Advisory Council" etc try first sponsor/donations (Michael, Frédéric?)
 
-Logo proposals:
+## Logo proposals:
 
 1) Beautiful "MathML Association" text:
    a) Background formula: https://cloud.githubusercontent.com/assets/567455/6742246/78681cce-ce8e-11e4-9b09-4dbb1fdabb92.png
