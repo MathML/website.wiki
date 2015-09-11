@@ -16,3 +16,19 @@ Agenda:
 perhaps tax-exempt status...)
 
 # Slogan Proposals
+
+
+* The MathML Association, a math group acting on the Web ; short: A group action for MathML
+* MathML advocacy and development
+* Modern Math Matters
+* Moving to Modern Math
+* Emancipate Math on the Web
+* Math in, Math out (on the web)
+* Math Meets Web
+* Web Math <3 Developers
+* Show me the math!
+* Let's make math on the Web real
+* Let's make math an integral part of the Web
+* Solving the problem of math on the Web
+* Because math is at the root of the Web
+* Let's raise the Web to the highest power
