@@ -32,3 +32,7 @@ perhaps tax-exempt status...)
 * Solving the problem of math on the Web
 * Because math is at the root of the Web
 * Let's raise the Web to the highest power
+* Mathemizing the web
+* Breaking down frontiers for math on the web
+* Infinite fun for online mathematicians
+* MathML Association: The mondial interest group of the MathML minority in the HTML5 context
