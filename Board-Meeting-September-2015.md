@@ -27,6 +27,7 @@ perhaps tax-exempt status...)
 * Math Meets Web
 * Web Math <3 Developers
 * Show me the math!
+* Do the math!
 * Let's make math on the Web real
 * Let's make math an integral part of the Web
 * Solving the problem of math on the Web
