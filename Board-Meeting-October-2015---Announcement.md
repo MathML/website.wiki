@@ -1,5 +1,5 @@
-Date and time to decide.
-On irc.freenode.net, \#mathml channel (you may use http://webchat.freenode.net).
+Date: Wednesday, Oct 28 2015, 7:00 PM UTC
+On irc.freenode.net, \#mathml channel (you may use http://webchat.freenode.net) and Mumble.
 
 Agenda:
                                                                  
