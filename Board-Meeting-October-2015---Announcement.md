@@ -5,5 +5,5 @@ Agenda:
                                                                  
 - Vote for a slogan. See https://github.com/MathML/website/wiki/Board-Meeting-September-2015---Announcement#slogan-proposals
 - Discuss progress on Form 1023 EZ (tax exempt status)
-- Discuss progress on affiliates (easy way to become friends, formal documents for partners/sponsors)
+- Discuss progress on affiliates (easy way to become friends, formal documents for partners/sponsors) https://github.com/MathML/website/pull/37
 - Discuss progress on donations (bank account)
