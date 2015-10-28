@@ -37,3 +37,6 @@ perhaps tax-exempt status...)
 * Breaking down frontiers for math on the web
 * Infinite fun for online mathematicians
 * MathML Association: The mondial interest group of the MathML minority in the HTML5 context
+
+* Web Math Matters
+* Promoting Math on the Web for All
