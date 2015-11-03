@@ -1,4 +1,4 @@
-Date: ???, Nov ?? 2015, ??? UTC
+Date: November 30th 2015, 7PM UTC
 On irc.freenode.net, \#mathml channel (you may use http://webchat.freenode.net) and Mumble.
 
 Agenda:
