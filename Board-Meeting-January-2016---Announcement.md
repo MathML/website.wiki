@@ -1,5 +1,5 @@
 Date: January 7th 2016, 7PM UTC
-On irc.freenode.net, \#mathml channel (you may use http://webchat.freenode.net) and Mumble.
+On irc.freenode.net, \#mathml channel (you may use http://webchat.freenode.net) and https://meet.jit.si/mathml.
 
 Agenda:
                                                                  
