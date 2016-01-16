@@ -1,3 +1,3 @@
 * [Board Meetings](/MathML/website/wiki#board-meetings)
-* [Projects](/website/wiki#projects)
-* [Events](/website/wiki#events)
+* [Projects](/MathML/website/wiki#projects)
+* [Events](/MathML/website/wiki#events)
