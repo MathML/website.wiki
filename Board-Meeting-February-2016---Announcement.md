@@ -1,4 +1,4 @@
-Date: February ?? 2016, ?? UTC
+Date: February 11 2016, 19h UTC
 Venue: https://meet.jit.si/mathml
 
 Agenda:
