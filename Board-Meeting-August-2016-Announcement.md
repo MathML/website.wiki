@@ -7,9 +7,9 @@ Agenda:
  * friends
  * news article on MathML
 * presentation mathml support
-** develop a best practice guide
-** native MathML on Firefox mobile
-** new extension mechanism for IE (compatible with Chrome and FF)
+ * develop a best practice guide
+ * native MathML on Firefox mobile
+ * new extension mechanism for IE (compatible with Chrome and FF)
 * Organisation efforts
-** consider moving organisation to germany
-** progress on the us paperwork
+ * consider moving organisation to germany
+ * progress on the us paperwork
