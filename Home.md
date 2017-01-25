@@ -1,7 +1,7 @@
 # MathML Wiki
 
 ## Board Meetings
-* November, 2016
+* September, 2016
 * [August, 2016](Board-Meeting-August-2016-Announcement) (canceled)
 * [March, 2016](Board-Meeting-March-2016---Announcement) (canceled)
 * [February, 2016](Board-Meeting-February-2016---Announcement) (canceled)
